@@ -46,12 +46,14 @@
                         <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 g-3">
                             <div class="col" v-for="app in appDatabase" :key="app.id">
                                 <div v-if="app.status != 'hide'" class="text-center">
-                                    <RouterLink :to="app.page" class="d-block text-decoration-none text-body">
+                                    <a :href="'https://lightningapps.org' + app.page" class="d-block text-decoration-none text-body" target="_blank" rel="noopener noreferrer">
+                                    <!-- <RouterLink :to="app.page" class="d-block text-decoration-none text-body"> -->
                                         <div class="d-flex align-items-center justify-content-center mb-2">
                                             <img :src="app.iconPath" :alt="app.name" class="img-fluid" width="70" height="70" style="border-radius: 16px;">
                                         </div>
                                         <small class="text-muted">{{ app.name }}</small>
-                                    </RouterLink>
+                                    <!-- </RouterLink> -->
+                                    </a>
                                 </div>
                             </div>
                         </div>
@@ -129,7 +131,7 @@
         </div>
 
         <footer class="text-center text-muted mt-4">
-            <small>&copy; 2025 Henry Krieger</small>
+            <small>&copy; 2025 Henry Krieger | <RouterLink to="/impressum">Impressum</RouterLink> | <RouterLink to="/privacy">Privacy</RouterLink></small>
         </footer>
     </div>
 </template>
