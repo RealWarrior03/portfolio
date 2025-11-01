@@ -7,6 +7,16 @@ const router = createRouter({
       path: '/',
       name: 'henrykrieger',
       component: () => import('../views/HenryKrieger.vue'),
+    },
+    {
+      path: '/impressum',
+      name: 'Impressum',
+      component: () => import('../views/Impressum.vue'),
+    },
+    {
+      path: '/privacy',
+      name: 'Privacy',
+      component: () => import('../views/Privacy.vue'),
     }
   ],
 })
